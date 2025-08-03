@@ -1,0 +1,36 @@
+{
+  "name": "cap-rfc2",
+  "version": "1.0.0",
+  "description": "A simple CAP project.",
+  "repository": "<Add your repository here>",
+  "license": "UNLICENSED",
+  "private": true,
+  "dependencies": {
+    "@sap/cds": "^9",
+    "@sap/cds-rfc": "^1.4.2",
+    "express": "^4"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "@cap-js/cds-types": "^0.13.0",
+    "@cap-js/sqlite": "^2"
+  },
+  "scripts": {
+    "start": "cds-serve"
+  },
+  "cds": {
+    "requires": {
+      "abaptrialRFC": {
+        "kind": "rfc",
+        "model": "srv/external/abaptrialRFC",
+        "[production]": {
+          "credentials": {
+            "destination": "abaptrialRFC"
+          }
+        }
+      }
+    }
+  }
+}
