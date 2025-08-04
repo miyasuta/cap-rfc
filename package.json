@@ -7,7 +7,8 @@
   "private": true,
   "dependencies": {
     "@sap/cds": "^9",
-    "@sap/cds-rfc": "^1.4.2",
+    "@sap/cds-rfc": "^2.0.2",
+    "@sap/xssec": "^4",
     "express": "^4"
   },
   "engines": {
@@ -15,7 +16,9 @@
   },
   "devDependencies": {
     "@cap-js/cds-types": "^0.13.0",
-    "@cap-js/sqlite": "^2"
+    "@cap-js/sqlite": "^2",
+    "@sap-rfc/node-rfc-library": "^1.1.2",
+    "@sap/cds-dk": ">=8"
   },
   "scripts": {
     "start": "cds-serve"
@@ -30,6 +33,11 @@
             "destination": "abaptrialRFC"
           }
         }
+      },
+      "connectivity": true,
+      "destinations": true,
+      "[production]": {
+        "auth": "xsuaa"
       }
     }
   }

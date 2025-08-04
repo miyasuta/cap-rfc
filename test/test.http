@@ -1,0 +1,23 @@
+@server=http://localhost:4004
+@username=alice
+@password=
+
+
+### createBP
+# @name createBP_POST
+POST {{server}}/odata/v4/rfc/createBP
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "header": {
+    "BP_ROLE": "01",
+    "EMAIL_ADDRESS": "test3@example.com",
+    "COMPANY_NAME": "COMPANY_NAME",
+    "CURRENCY_CODE": "JPY",
+    "CITY": "CITY",
+    "STREET": "STREET",
+    "COUNTRY": "JP",
+    "ADDRESS_TYPE": "02"
+  }
+}
